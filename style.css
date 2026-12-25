@@ -1254,6 +1254,7 @@ a:hover, button:hover {
 
 
 
+
 button:hover {
     color: #00000000;
 }
@@ -1447,5 +1448,17 @@ border: none;
 
 
 
+
+
+.hero-card {
+    padding: 10px;
+}
+
+@media (max-width: 800px){
+.hero-title, .setup-hashtag {
+    font-size: clamp(10px, 5vw, 52px);
+    line-height: 40px;
+}
+}
 
 
