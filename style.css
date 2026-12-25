@@ -1455,9 +1455,9 @@ border: none;
 }
 
 @media (max-width: 800px){
-.hero-title, .setup-hashtag {
-    font-size: clamp(10px, 5vw, 52px);
-    line-height: 40px;
+.hero-title, .setup-hashtag, .rooms-title {
+    font-size: clamp(20px, 5vw, 52px);
+    line-height: 30px;
 }
 }
 
